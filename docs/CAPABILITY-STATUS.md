@@ -12,8 +12,11 @@ This status separates shipped foundations from configured, connected, beta, stag
 | Deterministic response evaluation | Beta | Completion, JSON, and tool-call contracts where applicable |
 | Intelligence Trace 3.0 | Production | Route, plan, evaluation, Guard, policy, usage, and operational evidence; shipped foundation does not imply prompt/response persistence |
 | Agent Identity and Agent Guard | Beta | Signed tenant/principal binding and exact privileged-tool authorization; fail-closed |
-| AATS v0.9 | Draft in preparation | Proposed, implementation-independent requirements; no accreditation, certification, or standards-body endorsement implied |
+| AATS v0.9 | [Public working draft](https://github.com/ColomboAI-com/AATS/releases/tag/v0.9.0) | Proposed, implementation-independent requirements. Certification, accreditation, and endorsement require separate evidence. |
+| MC-1 Trust SDK | [v0.1.2 GitHub release](https://github.com/ColomboAI-com/mc1-trust-sdk/releases/tag/v0.1.2) | Python and TypeScript packages with checksums and provenance verification. The CLI reports local readiness against a declared subset of AATS controls. |
+| MC-1 Trust Reference | [Public source](https://github.com/ColomboAI-com/mc1-trust-reference) | Local reference applications and verification examples. Independent assurance requires a separate assessment. |
 | MC-1 Trust | Proposed / staged | Inventory, evidence, assurance, Registry, Passport, evaluator and certification flows require component-level implementation and verification before public availability claims |
+| AEGIS Autopilot | Private engineering preview | Approved local evaluations. Public package distribution, hosted migration and paid activation require separate release qualification. |
 | Agent Guard Edge | Staged | Connected-runtime enforcement requires authenticated edge, exact permissions, and proof of enforcement; no universal containment claim |
 | Intelligence Memory | Experimental | Tenant-scoped evaluated signals after evidence thresholds; no cross-tenant learning claim |
 | Adaptive Intelligence | Staged | Route-versus-train, lineage, evaluation, canary, reconciliation, and retirement foundations |
