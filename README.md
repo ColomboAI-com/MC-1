@@ -52,7 +52,7 @@ The status column below is a compact orientation. [Public capability status](doc
 | **MC-1 Everywhere** | Brings `colomboai/mc-1` to OpenAI-compatible agents, coding tools, harnesses, SDKs, and orchestration frameworks through verified recipes and compatibility evidence | Staged compatibility program; integration-specific production status is always stated |
 | **MC-1 Forward** | Extends MC-1 from intelligence execution into governed enterprise discovery and transformation | Staged read-only discovery foundation; consequential write autonomy remains gated |
 | **Agent Identity & Agent Guard** | Binds agent claims to a tenant and principal, checks exact permissions, and blocks unauthorized tool or advanced-runtime execution before provider spend | Beta and fail-closed |
-| **MC-1 Trust and AATS** | Defines a proposed continuous assurance framework for AI systems and agents, with identity, authorization, evidence, independent evaluation, and machine-readable trust as the intended product scope | AATS v0.9 draft in preparation; Trust product components remain proposed or staged until individually verified |
+| **MC-1 Trust and AATS** | Defines a proposed continuous assurance framework for AI systems and agents, with identity, authorization, evidence, independent evaluation, and machine-readable trust as the intended product scope | AATS v0.9 is a public working draft. The Trust SDK and reference applications are published. Hosted Trust components retain their own release gates. |
 | **Adaptive Intelligence** | Compares route-versus-train economics, governs authorized training, captures lineage, evaluates challengers, and supports canary-first specialization | Staged; live training and export remain provider/policy gated |
 | **Advanced Runtime** | Governs replanning, multimodal pipelines, deliberation, Guard Edge, and Physical AI through authenticated customer-compute runtimes | Staged and external-runtime gated; never inferred from a model name |
 | **FinOps, Billing & Enterprise Control** | Coordinates budgets, prepaid credits, provider cost evidence, BYOK separation, plans, audit, sovereignty, and organization policy | Production foundations; provider- and contract-specific features remain explicit |
@@ -63,6 +63,12 @@ See [the detailed MC-1 product map](docs/PRODUCT-SUITE.md) and [public capabilit
 ### MC-1 Trust
 
 **Trust Infrastructure for Autonomous Intelligence.** MC-1 Trust is the proposed continuous trust layer around AI deployments and autonomous agents. AATS—the **AI & Agentic Trust Standard**—defines requirements independently of any MC-1 implementation. [Read the Trust overview](docs/TRUST.md), including the intended architecture, evidence model, and current maturity boundary.
+
+- Download the Python wheel and TypeScript archive from the [Trust SDK v0.1.2 GitHub release](https://github.com/ColomboAI-com/mc1-trust-sdk/releases/tag/v0.1.2). [Verify the downloads before installing](https://github.com/ColomboAI-com/mc1-trust-sdk/blob/v0.1.2/README.md#verify-github-release-downloads).
+- Explore [MC-1 Trust Reference](https://github.com/ColomboAI-com/mc1-trust-reference) for local assurance demonstrations and pinned-key registry verification examples.
+- Read the [AATS v0.9 public working draft](https://github.com/ColomboAI-com/AATS/releases/tag/v0.9.0).
+
+AEGIS Autopilot remains a private engineering preview for approved evaluators. Public package distribution, hosted migration and paid activation require separate release qualification.
 
 ## What is new in the current platform
 
